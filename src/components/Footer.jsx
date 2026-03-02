@@ -12,7 +12,7 @@ export default function Footer() {
                 <Activity className="w-5 h-5 text-white" />
               </div>
               <span className="font-heading font-bold text-lg">
-                Medi<span className="text-green-400">Connect</span>
+                Curelex
               </span>
             </div>
             <p className="text-green-300 text-sm leading-relaxed">

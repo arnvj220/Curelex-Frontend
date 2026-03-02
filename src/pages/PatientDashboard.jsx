@@ -63,7 +63,7 @@ export default function PatientDashboard({ patient, setCurrentPatient }) {
             <div className="w-9 h-9 bg-green-500 rounded-xl flex items-center justify-center">
               <Activity className="w-5 h-5 text-white" />
             </div>
-            <span className="font-heading font-bold text-lg">Medi<span className="text-green-400">Connect</span></span>
+            <span className="font-heading font-bold text-lg">Curelex</span>
           </Link>
         </div>
 

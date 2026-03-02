@@ -143,7 +143,7 @@ export default function DoctorSignUp() {
             <div className="w-9 h-9 bg-green-700 rounded-xl flex items-center justify-center">
               <Activity className="w-5 h-5 text-white" />
             </div>
-            <span className="font-heading font-bold text-lg text-green-800">Medi<span className="text-green-500">Connect</span></span>
+            <span className="font-heading font-bold text-lg text-green-800">Curelex</span>
           </Link>
           <h1 className="font-heading text-3xl font-bold text-gray-900 mb-2">Doctor Registration</h1>
           <p className="text-gray-500 text-sm">Submit your credentials for verification</p>
